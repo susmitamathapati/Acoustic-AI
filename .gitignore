@@ -1,0 +1,40 @@
+# Python
+venv/
+ai/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# Datasets and archives
+ML/source_datasets/
+ML/new_data_raw/
+ML/dataset/
+ML/dataset_final/
+*.wav
+*.zip
+*.rar
+*.7z
+
+# Trained models
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+
+# Secrets and temporary files
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+
